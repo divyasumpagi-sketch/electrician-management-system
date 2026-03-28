@@ -58,7 +58,6 @@ This project is a web-based application designed to manage electricians, assign 
 
 ---
 ## 🗄 Database
-## 🗄 Database
 This project uses SQLite as the database because it is lightweight, serverless, and easy to set up. It does not require any separate installation or configuration, making it ideal for small-scale applications and development environments. SQLite stores data locally in a single file, which simplifies project setup and portability. It was chosen to focus on core application functionality without the overhead of managing a full database server.
 
 
